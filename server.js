@@ -9,7 +9,7 @@ const server = http.createServer(app);
 const io = new Server(server);
 const PORT = process.env.PORT || 3000;
 
-app.use(express.static(path.join(__dirname, "public")));
+app.use(express.static(path.join(__dirname)));
 
 const rooms = new Map();
 const COLORS = ["#38bdf8", "#f472b6", "#a78bfa", "#34d399", "#fb923c", "#facc15", "#f87171"];
